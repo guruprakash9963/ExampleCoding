@@ -1,0 +1,70 @@
+.video-styles {
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+
+
+}
+
+.video-images {
+    width: 320px;
+    height: 170px;
+    right: 3px;
+    bottom: 3px;
+}
+
+.channel-profile {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.video-content {
+    display: flex;
+    margin-top: 10px;
+}
+
+.video-text {
+    width: 300px;
+    font-weight: bold;
+}
+
+.channel-owner {
+    margin-top: 10px;
+    color: rgb(58, 57, 57);
+}
+
+.video-details {
+    color: rgb(58, 57, 57);
+}
+
+.video-timings {
+    background-color: black;
+    color: white;
+    padding: 3px;
+}
+
+@media(max-width:600px) {
+    .video-styles {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(min-width:700px)and(max-width:800px) {
+    .video-styles {
+        background-color: black;
+    }
+
+}
+
+@media(max-width:1000px) {
+    .video-styles {
+        grid-template-columns: 1fr 1fr 1fr;
+        font-size: 20px;
+
+    }
+}
+
+
+.video-section {}

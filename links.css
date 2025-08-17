@@ -1,0 +1,24 @@
+.profile-picture:hover {
+    background-color: white;
+
+}
+
+.hovering-section:hovering {
+    position: relative;
+    display: flex;
+    background-color: red;
+    height: 70px;
+    width: 210px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 3px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 3px 3px 3px 3px rgb(0, 0, 0);
+    position: relative;
+
+}
+
+.hovering-function {
+    position: absolute;
+}

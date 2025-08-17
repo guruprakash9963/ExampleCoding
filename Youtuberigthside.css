@@ -1,0 +1,32 @@
+.right-border {
+    background-color: white;
+    position: fixed;
+    width: 70px;
+    left: 0;
+    bottom: 0;
+    top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    flex-direction: column;
+    padding-bottom: 100px;
+    padding-top: 30px;
+}
+
+
+.right-logos {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 25px;
+    width: 25px;
+    padding-bottom: 10px;
+
+}
+
+.side-font {
+    font-size: 12px;
+
+
+}

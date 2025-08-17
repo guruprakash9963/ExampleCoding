@@ -1,0 +1,103 @@
+.darshi {
+    color: red;
+}
+
+.darshi:active {
+    background-color: aqua;
+    color: black;
+    box-shadow: 5px 5px 10px rgb(46, 164, 79);
+}
+
+.Amazon2 {
+    background-color: rgb(255, 164, 28);
+    color: black;
+    height: 30px;
+    width: 200px;
+    border: none;
+    border-radius: 18px;
+    margin-right: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+
+
+.Uber:active {
+    background-color: blue;
+    opacity: 0.8;
+}
+
+.Amazon:hover {
+    background-color: rgb(117, 107, 181);
+    color: brown;
+}
+
+.Amazon1 {
+    background-color: rgb(255, 216, 20);
+    color: black;
+    height: 30px;
+    width: 200px;
+    border: none;
+    border-radius: 18px;
+    margin-right: 10px;
+    margin-right: 10px;
+
+}
+
+.GitHub:active {
+    box-shadow: 5px 5px 10px;
+}
+
+.rocky {
+    color: rgb(0, 118, 0);
+}
+
+.rocky:hover {
+    opacity: 0.5;
+}
+
+#guru {
+    color: black;
+    font-size: 20px;
+}
+
+.Ama {
+    color: rgb(0, 113, 133);
+}
+
+.Uber {
+    background-color: black;
+    color: white;
+    height: 35px;
+    width: 120px;
+    border: none;
+    margin-right: 10px;
+}
+
+.Amazon {
+    background-color: rgb(255, 216, 20);
+    color: black;
+    height: 30px;
+    width: 200px;
+    border: none;
+    border-radius: 18px;
+    margin-right: 10px;
+    transition: background-color 1s, color 1s;
+
+
+
+}
+
+.GitHub {
+    background-color: rgb(46, 164, 79);
+    color: white;
+    height: 35px;
+    width: 105px;
+    border: none;
+    border-radius: 5px;
+    transition: box-shadow 0.15s;
+}
+
+.GitHub:active {
+    box-shadow: 5px 5px 10px rgb(255, 216, 20);
+}

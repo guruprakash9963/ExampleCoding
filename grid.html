@@ -1,0 +1,87 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .a {
+        background-color: rgb(0, 89, 255);
+        width: 90px;
+        height: 30px;
+        color: white;
+        text-align: center;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        border-radius: 3px;
+        border: none;
+    }
+</style>
+
+<body>
+    <div style="display: grid;
+    grid-template-columns: 200px 75px;
+    padding-bottom: 3px;">
+        <div style="background-color: aqua;">200px</div>
+        <div style="background-color: chartreuse;">75px</div>
+
+    </div>
+    <div style="display: grid;
+    grid-template-columns: 50px 1fr 75px;
+    padding-bottom: 5px;">
+        <div style="background-color: red;">Col1</div>
+        <div style="background-color:red;">Col1</div>
+        <div style="background-color:red;">Col1</div>
+
+    </div>
+    <div style="display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap:20px ;
+    row-gap:10px;
+    margin-bottom: 5px;">
+        <div style="background-color: aqua;">Col1</div>
+        <div style="background-color: aqua;">Col1</div>
+        <div style="background-color: aqua;">Col1</div>
+        <div style="background-color: aqua;">Col1</div>
+        <div style="background-color: aqua;">Col1</div>
+        <div style="background-color: aqua;">Col1</div>
+        <div style="background-color: aqua;">Col1</div>
+        <div style="background-color: aqua;">Col1</div>
+    </div>
+    <div style="display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 5px;">
+        <div> <img style="height: 200px;
+        " src="images/images.png" alt=""></div>
+        <div> <img style="height: 200px;
+            " src="images/images.png" alt=""></div>
+        <div> <img style="height: 200px;
+                " src="images/images.png" alt=""></div>
+
+        <div style="font-weight: bold;">Oliver</div>
+        <div style="font-weight: bold;">Mimi</div>
+        <div style="font-weight: bold;">Rex</div>
+        <div style="display: grid;
+        grid-template-columns: 30px 1fr;
+        align-items: center;
+        column-gap: 10px;"><img style="height: 30px;border-radius: 15px;
+        " src="images/images.png" alt=""> 2 mutual friends </div>
+        <div style="display: grid;
+        grid-template-columns: 30px 1fr;
+        align-items: center;
+        column-gap: 10px;"><img style="
+        height: 30px;
+        border-radius: 15px;" src="images/images.png" alt="">3 mutual friends</div>
+        <div style="display: grid;
+        grid-template-columns: 30px 1fr;
+        align-items: center;
+        column-gap: 10px;"><img style="height: 30px;border-radius: 15px;" src="images/images.png" alt="">4 mutual
+            friends</div>
+        <div><button class="a">Add Friend</button></div>
+        <div><button class="a">Add Friend</button></div>
+        <div><button class="a">Add Friend</button></div>
+    </div>
+</body>
+
+</html>
